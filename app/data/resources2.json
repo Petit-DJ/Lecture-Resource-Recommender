@@ -1,0 +1,1801 @@
+[
+  {
+    "id": "dsa-001",
+    "title": "Code with Harry",
+    "url": null,
+    "type": "person",
+    "category": "DSA",
+    "subcategory": null,
+    "topics": [
+      "DSA"
+    ],
+    "difficulty": null,
+    "notes": "Basic channel"
+  },
+  {
+    "id": "dsa-002",
+    "title": "Apna College",
+    "url": null,
+    "type": "person",
+    "category": "DSA",
+    "subcategory": null,
+    "topics": [
+      "DSA"
+    ],
+    "difficulty": null,
+    "notes": "Basic channel"
+  },
+  {
+    "id": "dsa-003",
+    "title": "Neso Academy",
+    "url": "https://youtube.copm/playlist?list=PLBlnK6fEyqRhX6r2uhhlubuF5QextdCSM&feature=shared",
+    "type": "playlist",
+    "category": "DSA",
+    "subcategory": null,
+    "topics": [
+      "DSA"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "dsa-004",
+    "title": "Abdul Bari",
+    "url": "https://www.youtube.com/playlist?list=PLAXnLdrLnQpRcveZTtD644gM9uzYqJCwr",
+    "type": "playlist",
+    "category": "DSA",
+    "subcategory": null,
+    "topics": [
+      "DSA"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "dsa-005",
+    "title": "Striver → Take you forward",
+    "url": "https://takeuforward.org/",
+    "type": "website",
+    "category": "DSA",
+    "subcategory": null,
+    "topics": [
+      "DSA"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "dsa-006",
+    "title": "Grokking Algorithms",
+    "url": "https://www.algorithmik.in/grokking-data-structures.pdf",
+    "type": "book",
+    "category": "DSA",
+    "subcategory": null,
+    "topics": [
+      "DSA",
+      "Algorithms"
+    ],
+    "difficulty": null,
+    "notes": "Very basic"
+  },
+  {
+    "id": "dsa-007",
+    "title": "The Algorithm Design Manual",
+    "url": "https://mimoza.marmara.edu.tr/~msakalli/cse706_12/SkienaTheAlgorithmDesignManual.pdf",
+    "type": "book",
+    "category": "DSA",
+    "subcategory": null,
+    "topics": [
+      "DSA",
+      "Algorithms"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "dsa-008",
+    "title": "Introduction to algorithms",
+    "url": "https://enos.itcollege.ee/~japoia/algorithms/GT/Introduction_to_algorithms-3rd%20Edition.pdf",
+    "type": "book",
+    "category": "DSA",
+    "subcategory": null,
+    "topics": [
+      "Algorithms"
+    ],
+    "difficulty": "advanced",
+    "notes": "Not for DSA directly but for Algorithms"
+  },
+  {
+    "id": "dsa-009",
+    "title": "Algorithms",
+    "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/",
+    "type": "website",
+    "category": "DSA",
+    "subcategory": null,
+    "topics": [
+      "DSA",
+      "Algorithms"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "oops-java-001",
+    "title": "Kunal Kushwaha Playlist",
+    "url": "https://www.youtube.com/playlist?list=PL9gnSGHSqcno1G3XjUbwzXHL8_EttOuKk",
+    "type": "playlist",
+    "category": "OOPs",
+    "subcategory": "Java",
+    "topics": [
+      "OOP"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "oops-cpp-001",
+    "title": "Saurabh Shukla Playlist",
+    "url": "https://youtube.com/playlist?list=PLLYz8uHU480j37APNXBdPz7YzAi4XlQUF&si=OoVlD6NfFsmx9r-E",
+    "type": "playlist",
+    "category": "OOPs",
+    "subcategory": "C++",
+    "topics": [
+      "OOP"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "oops-cpp-002",
+    "title": "MCQ Practice → Interview Bits",
+    "url": "https://www.interviewbit.com/oops-mcq/",
+    "type": "practice",
+    "category": "OOPs",
+    "subcategory": "C++",
+    "topics": [
+      "OOP"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "oops-cpp-003",
+    "title": "India Bix",
+    "url": "https://www.indiabix.com/cpp-programming/oops-concepts/",
+    "type": "practice",
+    "category": "OOPs",
+    "subcategory": "C++",
+    "topics": [
+      "OOP"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "os-001",
+    "title": "Love Babbar One Shot",
+    "url": "https://youtu.be/3obEP8eLsCw?si=ymOE6Mtk5-zSrC1X",
+    "type": "video",
+    "category": "OS",
+    "subcategory": null,
+    "topics": [
+      "OS"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "os-002",
+    "title": "Gate Smashers",
+    "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiGz9donHRrE9I3Mwn6XdP8p",
+    "type": "playlist",
+    "category": "OS",
+    "subcategory": null,
+    "topics": [
+      "OS"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "os-003",
+    "title": "Interview Question → Interview Bit",
+    "url": "https://www.interviewbit.com/operating-system-interview-questions/",
+    "type": "practice",
+    "category": "OS",
+    "subcategory": null,
+    "topics": [
+      "OS"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "os-004",
+    "title": "MCQ Practise → Interview Bit",
+    "url": "https://www.interviewbit.com/operating-system-mcq/",
+    "type": "practice",
+    "category": "OS",
+    "subcategory": null,
+    "topics": [
+      "OS"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "os-005",
+    "title": "CS 162 Berkeley",
+    "url": "https://youtube.com/playlist?list=PLF2K2xZjNEf97A_uBCwEl61sdxWVP7VWC&si=bCG-GOZkLe0nVHrj",
+    "type": "playlist",
+    "category": "OS",
+    "subcategory": null,
+    "topics": [
+      "OS"
+    ],
+    "difficulty": null,
+    "notes": "Do it only if you’re interested and have time"
+  },
+  {
+    "id": "os-006",
+    "title": "OS OSTEP Book",
+    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+    "type": "book",
+    "category": "OS",
+    "subcategory": null,
+    "topics": [
+      "OS"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "os-007",
+    "title": "Abraham Silberschatz OS Book",
+    "url": "https://os.ecci.ucr.ac.cr/slides/Abraham-Silberschatz-Operating-System-Concepts-10th-2018.pdf",
+    "type": "book",
+    "category": "OS",
+    "subcategory": null,
+    "topics": [
+      "OS"
+    ],
+    "difficulty": null,
+    "notes": "Do only if you have time"
+  },
+  {
+    "id": "dbms-001",
+    "title": "Love Babbar One Shot",
+    "url": "https://youtu.be/dl00fOOYLOM?si=VACnyYbrGbrw3RiZ",
+    "type": "video",
+    "category": "DBMS",
+    "subcategory": null,
+    "topics": [
+      "DBMS"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "dbms-002",
+    "title": "Riti Kumari One Shot",
+    "url": "https://youtu.be/scxc0FXp2rg?si=a8GGFM6b4Ih5CDpX",
+    "type": "video",
+    "category": "DBMS",
+    "subcategory": null,
+    "topics": [
+      "DBMS"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "dbms-003",
+    "title": "CS 186 Berkeley",
+    "url": "https://www.youtube.com/user/CS186Berkeley/videos",
+    "type": "website",
+    "category": "DBMS",
+    "subcategory": null,
+    "topics": [
+      "DBMS"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "dbms-004",
+    "title": "MCQ Practise → Interview Bit",
+    "url": "https://www.interviewbit.com/dbms-mcq/",
+    "type": "practice",
+    "category": "DBMS",
+    "subcategory": null,
+    "topics": [
+      "DBMS"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "dbms-005",
+    "title": "Arpit Bhayani DBMS playlist",
+    "url": "https://youtube.com/playlist?list=PLsdq-3Z1EPT2C-Da7Jscr7NptGcIZgQ2l&si=-H8ISCAaKblVQAUb",
+    "type": "playlist",
+    "category": "DBMS",
+    "subcategory": null,
+    "topics": [
+      "DBMS"
+    ],
+    "difficulty": "advanced",
+    "notes": "Warning !! Bit Advanced for freshers"
+  },
+  {
+    "id": "dbms-sql-001",
+    "title": "Love Babbar Video for concepts",
+    "url": "https://youtu.be/D_wNQR3LeeM?si=ujw-kn0Y397Ty13l",
+    "type": "video",
+    "category": "DBMS",
+    "subcategory": "SQL",
+    "topics": [
+      "SQL"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "dbms-sql-002",
+    "title": "Love Babbar Video for practice",
+    "url": "https://youtu.be/vIq9zkpGWc8?si=yN6aeDCJW3CjMyY-",
+    "type": "video",
+    "category": "DBMS",
+    "subcategory": "SQL",
+    "topics": [
+      "SQL"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "dbms-sql-003",
+    "title": "SQL 50",
+    "url": "https://leetcode.com/studyplan/top-sql-50/",
+    "type": "practice",
+    "category": "DBMS",
+    "subcategory": "SQL",
+    "topics": [
+      "SQL"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "cn-001",
+    "title": "Bogdan Stashchuk One Shot",
+    "url": "https://youtu.be/PhjHXeMNpp8?si=PaKUsCKa-eX0E7Wf",
+    "type": "video",
+    "category": "CN",
+    "subcategory": null,
+    "topics": [
+      "Computer Networks"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "cn-002",
+    "title": "CN Top Down Approach Playlist",
+    "url": "https://youtube.com/playlist?list=PL1ya5dD_M8uX-BLUF1FEvUNsYWQL5_l0O&si=rDSD-_BFfnZDhxwv",
+    "type": "playlist",
+    "category": "CN",
+    "subcategory": null,
+    "topics": [
+      "Computer Networks"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "cn-003",
+    "title": "MCQ Practise → Interview Bit",
+    "url": "https://www.interviewbit.com/computer-network-mcq/",
+    "type": "practice",
+    "category": "CN",
+    "subcategory": null,
+    "topics": [
+      "Computer Networks"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "system-design-lld-001",
+    "title": "Aryan Mittal Playlist",
+    "url": "https://youtube.com/playlist?list=PLpxM6m39X_t-Rk9lZVVD4U6JycAAIIEDW&si=3brbFYhHfnlzADZz",
+    "type": "playlist",
+    "category": "System Design",
+    "subcategory": "LLD",
+    "topics": [
+      "LLD"
+    ],
+    "difficulty": null,
+    "notes": "do only whatever is required for your level"
+  },
+  {
+    "id": "system-design-lld-002",
+    "title": "Cool Blogs",
+    "url": "https://github.com/ashishps1/awesome-low-level-design",
+    "type": "repository",
+    "category": "System Design",
+    "subcategory": "LLD",
+    "topics": [
+      "LLD"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "system-design-lld-003",
+    "title": "LLD Primer",
+    "url": "https://github.com/prasadgujar/low-level-design-primer",
+    "type": "repository",
+    "category": "System Design",
+    "subcategory": "LLD",
+    "topics": [
+      "LLD"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "system-design-hld-001",
+    "title": "Pranav Bhaiya yt videos (ACD)",
+    "url": "https://youtu.be/FZyccT0walU?si=9TgkmbBkLVajjE33",
+    "type": "video",
+    "category": "System Design",
+    "subcategory": "HLD",
+    "topics": [
+      "HLD"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "system-design-hld-002",
+    "title": "Jordan has no life yt playlist",
+    "url": "https://youtube.com/playlist?list=PLjTveVh7FakLdTmm42TMxbN8PvVn5g4KJ&si=b_bUjnSmTE3bfQkb",
+    "type": "playlist",
+    "category": "System Design",
+    "subcategory": "HLD",
+    "topics": [
+      "HLD"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "system-design-hld-003",
+    "title": "Shivam Bhadani",
+    "url": "https://medium.com/@shivambhadani_/system-design-for-beginners-everything-you-need-in-one-article-c74eb702540b",
+    "type": "article",
+    "category": "System Design",
+    "subcategory": "HLD",
+    "topics": [
+      "HLD"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "system-design-hld-004",
+    "title": "Alex Xu",
+    "url": "https://bytes.usc.edu/~saty/courses/docs/data/SystemDesignInterview.pdf",
+    "type": "book",
+    "category": "System Design",
+    "subcategory": "HLD",
+    "topics": [
+      "HLD"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "ai-ml-001",
+    "title": "Stanford CS229 ML [Andrew Ng]",
+    "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU",
+    "type": "playlist",
+    "category": "Artificial Intelligence & Machine Learning",
+    "subcategory": null,
+    "topics": [
+      "Machine Learning"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "ai-ml-002",
+    "title": "Neural Networks [Karapathy Sensei]",
+    "url": "https://www.youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ",
+    "type": "playlist",
+    "category": "Artificial Intelligence & Machine Learning",
+    "subcategory": null,
+    "topics": [
+      "Neural Networks"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "ai-ml-003",
+    "title": "Courses → Deeplearning ai",
+    "url": "https://www.deeplearning.ai/courses/",
+    "type": "course",
+    "category": "Artificial Intelligence & Machine Learning",
+    "subcategory": null,
+    "topics": [
+      "Machine Learning",
+      "Deep Learning"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "ai-ml-004",
+    "title": "Intro to AI/ML/DL → Demystification",
+    "url": "https://virgili0.github.io/Virgilio/paradiso/demystification-ai-ml-dl.html#what-are-artificial-intelligence-machine-learning-and-deep-learning",
+    "type": "article",
+    "category": "Artificial Intelligence & Machine Learning",
+    "subcategory": null,
+    "topics": [
+      "AI",
+      "Machine Learning",
+      "Deep Learning"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "ai-ml-005",
+    "title": "Deep Learning → Dive into DL",
+    "url": "https://d2l.ai/index.html",
+    "type": "book",
+    "category": "Artificial Intelligence & Machine Learning",
+    "subcategory": null,
+    "topics": [
+      "Deep Learning"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "ai-ml-006",
+    "title": "Prompts → Prompting Guide",
+    "url": "https://www.promptingguide.ai/",
+    "type": "website",
+    "category": "Artificial Intelligence & Machine Learning",
+    "subcategory": null,
+    "topics": [
+      "Prompting"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "ai-ml-007",
+    "title": "MLOps → Huyenchip",
+    "url": "https://huyenchip.com/mlops/",
+    "type": "website",
+    "category": "Artificial Intelligence & Machine Learning",
+    "subcategory": null,
+    "topics": [
+      "MLOps"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "ai-ml-008",
+    "title": "ML Through code → tensortonic",
+    "url": "https://www.tensortonic.com/",
+    "type": "website",
+    "category": "Artificial Intelligence & Machine Learning",
+    "subcategory": null,
+    "topics": [
+      "Machine Learning"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "ai-ml-009",
+    "title": "Deep Learning → Deep-ml",
+    "url": "https://www.deep-ml.com/",
+    "type": "practice",
+    "category": "Artificial Intelligence & Machine Learning",
+    "subcategory": null,
+    "topics": [
+      "Deep Learning"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "moocs-001",
+    "title": "CS50 → CS50x",
+    "url": "https://pll.harvard.edu/course/cs50-introduction-computer-science",
+    "type": "course",
+    "category": "MOOCs & Others",
+    "subcategory": null,
+    "topics": [
+      "Computer Science"
+    ],
+    "difficulty": null,
+    "notes": "Check out other CS50 courses as well"
+  },
+  {
+    "id": "moocs-002",
+    "title": "Computer Organisation & Architecture → Nand2Tetris",
+    "url": "https://www.nand2tetris.org/",
+    "type": "course",
+    "category": "MOOCs & Others",
+    "subcategory": null,
+    "topics": [
+      "Computer Organisation & Architecture"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "moocs-003",
+    "title": "Stanford’s Code in Place → CIP",
+    "url": "https://codeinplace.stanford.edu/",
+    "type": "course",
+    "category": "MOOCs & Others",
+    "subcategory": null,
+    "topics": [
+      "Programming"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "moocs-004",
+    "title": "C programming → Beej's Guide",
+    "url": "https://beej.us/guide/bgc/",
+    "type": "website",
+    "category": "MOOCs & Others",
+    "subcategory": null,
+    "topics": [
+      "C"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "moocs-005",
+    "title": "Python → Checkio",
+    "url": "https://py.checkio.org/",
+    "type": "practice",
+    "category": "MOOCs & Others",
+    "subcategory": null,
+    "topics": [
+      "Python"
+    ],
+    "difficulty": null,
+    "notes": "Learn Python with a game"
+  },
+  {
+    "id": "moocs-006",
+    "title": "All of CS → Functional Computer Science",
+    "url": "https://functionalcs.github.io/curriculum/?ref=tamerlan.dev#Principles%20of%20Functional%20Programming",
+    "type": "curriculum",
+    "category": "MOOCs & Others",
+    "subcategory": null,
+    "topics": [
+      "Computer Science"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "moocs-007",
+    "title": "Be an SWE → P1xt",
+    "url": "https://github.com/P1xt/p1xt-guides?ref=tamerlan.dev",
+    "type": "repository",
+    "category": "MOOCs & Others",
+    "subcategory": null,
+    "topics": [
+      "Software Engineering"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "moocs-008",
+    "title": "Web Development → Learnwebd",
+    "url": "https://learnwebdev.vercel.app/",
+    "type": "website",
+    "category": "MOOCs & Others",
+    "subcategory": null,
+    "topics": [
+      "Web Development"
+    ],
+    "difficulty": null,
+    "notes": "Source text includes trailing 'ev' after the URL"
+  },
+  {
+    "id": "moocs-009",
+    "title": "JS & React → Learning Patterns",
+    "url": "https://archive.org/details/learning-patterns/learning-patterns-final-v1.1/page/n5/mode/1up",
+    "type": "book",
+    "category": "MOOCs & Others",
+    "subcategory": null,
+    "topics": [
+      "JavaScript",
+      "React"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "moocs-010",
+    "title": "Theory Of computation + PPL → OpenDSA",
+    "url": "https://opendsa.cs.vt.edu/ODSA/Books/PL/html/index.html",
+    "type": "course",
+    "category": "MOOCs & Others",
+    "subcategory": null,
+    "topics": [
+      "Theory of Computation",
+      "PPL"
+    ],
+    "difficulty": null,
+    "notes": "WARNING: A bit too advance for 1st yr."
+  },
+  {
+    "id": "moocs-011",
+    "title": "National Digital Library of India → NLDI",
+    "url": "https://ndl.iitkgp.ac.in/he_browse/ddc?ddc%5B%5D=600%2F620",
+    "type": "website",
+    "category": "MOOCs & Others",
+    "subcategory": null,
+    "topics": [
+      "Computer Science"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "moocs-012",
+    "title": "Feel bad about your life → Hack Club",
+    "url": "https://hackclub.com/",
+    "type": "community",
+    "category": "MOOCs & Others",
+    "subcategory": null,
+    "topics": [
+      "Computer Science"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "moocs-013",
+    "title": "ML Projects → GitHub",
+    "url": "https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code?tab=readme-ov-file",
+    "type": "repository",
+    "category": "MOOCs & Others",
+    "subcategory": null,
+    "topics": [
+      "Machine Learning"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "moocs-014",
+    "title": "Akira CS-Resources → GitHub",
+    "url": "https://github.com/the-akira/Computer-Science-Resources?tab=readme-ov-file",
+    "type": "repository",
+    "category": "MOOCs & Others",
+    "subcategory": null,
+    "topics": [
+      "Computer Science"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "moocs-015",
+    "title": "Baby code → Code org",
+    "url": "https://code.org/en-US",
+    "type": "website",
+    "category": "MOOCs & Others",
+    "subcategory": null,
+    "topics": [
+      "Programming"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "moocs-016",
+    "title": "For a 5 yr. old → CS Unplugged",
+    "url": "https://www.csunplugged.org/en/plugging-it-in/",
+    "type": "website",
+    "category": "MOOCs & Others",
+    "subcategory": null,
+    "topics": [
+      "Computer Science"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "moocs-017",
+    "title": "OSSU → Website",
+    "url": "https://ossu.firebaseapp.com/#/",
+    "type": "curriculum",
+    "category": "MOOCs & Others",
+    "subcategory": null,
+    "topics": [
+      "Computer Science"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "moocs-018",
+    "title": "The Open Source CS Degree → YouTube",
+    "url": "https://www.youtube.com/watch?v=NyOvFSP_IpQ",
+    "type": "video",
+    "category": "MOOCs & Others",
+    "subcategory": null,
+    "topics": [
+      "Computer Science"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "moocs-019",
+    "title": "Open Source Deg. → TOSCSD",
+    "url": "https://github.com/ForrestKnight/open-source-cs?ref=tamerlan.dev",
+    "type": "repository",
+    "category": "MOOCs & Others",
+    "subcategory": null,
+    "topics": [
+      "Computer Science"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "moocs-020",
+    "title": "Web 3 & AI → Learn Web3",
+    "url": "https://learnweb3.io/",
+    "type": "website",
+    "category": "MOOCs & Others",
+    "subcategory": null,
+    "topics": [
+      "Web3",
+      "AI"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "moocs-021",
+    "title": "Web 3 → Alchemy University",
+    "url": "https://www.alchemy.com/university",
+    "type": "course",
+    "category": "MOOCs & Others",
+    "subcategory": null,
+    "topics": [
+      "Web3"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "moocs-022",
+    "title": "Fullstack → Fullstackopen",
+    "url": "https://fullstackopen.com/en/",
+    "type": "course",
+    "category": "MOOCs & Others",
+    "subcategory": null,
+    "topics": [
+      "Fullstack"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "moocs-023",
+    "title": "Make a game → godotengine",
+    "url": "https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html",
+    "type": "course",
+    "category": "MOOCs & Others",
+    "subcategory": null,
+    "topics": [
+      "Game Development"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "cs-engineering-books-001",
+    "title": "The Pragmatic Programmer",
+    "url": "https://cdn.ttgtmedia.com/rms/pdf/pragmatic_programmer_ch4.pdf",
+    "type": "book",
+    "category": "CS & Engineering Related Books",
+    "subcategory": null,
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "cs-engineering-books-002",
+    "title": "The Mythical Man- Month",
+    "url": "https://web.eecs.umich.edu/~weimerw/2018-481/readings/mythical-man-month.pdf",
+    "type": "book",
+    "category": "CS & Engineering Related Books",
+    "subcategory": null,
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "cs-engineering-books-003",
+    "title": "The Enigma",
+    "url": "https://edu.anarcho-copy.org/Philosophy/Alan%20Turing%20The%20Enigma.pdf",
+    "type": "book",
+    "category": "CS & Engineering Related Books",
+    "subcategory": null,
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "cs-engineering-books-004",
+    "title": "CSAPP",
+    "url": "https://mrce.in/ebooks/Computer%20Systems%20A%20Programmer%E2%80%99s%20Perspective%203rd%20Ed.pdf",
+    "type": "book",
+    "category": "CS & Engineering Related Books",
+    "subcategory": null,
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "cs-engineering-books-005",
+    "title": "The Art of Doingg Sci. & Engineering",
+    "url": "https://worrydream.com/refs/Hamming_1997_-_The_Art_of_Doing_Science_and_Engineering.pdf",
+    "type": "book",
+    "category": "CS & Engineering Related Books",
+    "subcategory": null,
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "cs-engineering-books-006",
+    "title": "How to get 24LPA as Fresher",
+    "url": "https://digitalcommons.unomaha.edu/cgi/viewcontent.cgi?article=1010&context=louisepound",
+    "type": "book",
+    "category": "CS & Engineering Related Books",
+    "subcategory": null,
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "cs-engineering-books-007",
+    "title": "Story telling with data",
+    "url": "https://download.e-bookshelf.de/download/0003/9848/78/L-G-0003984878-0008706570.pdf",
+    "type": "book",
+    "category": "CS & Engineering Related Books",
+    "subcategory": null,
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "people-001",
+    "title": "Ray",
+    "url": "https://x.com/rayXtwt",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Twitter/X",
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "people-002",
+    "title": "Atulit",
+    "url": "https://x.com/atulit_gaur",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Twitter/X",
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "people-003",
+    "title": "Tomato",
+    "url": "https://x.com/neembu_paani31",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Twitter/X",
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "people-004",
+    "title": "Lynx",
+    "url": "https://x.com/Purring_Lynx",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Twitter/X",
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "people-005",
+    "title": "Shivam Bhadani",
+    "url": "https://x.com/shivambhadani_",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Twitter/X",
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "people-006",
+    "title": "AnushkaWonders",
+    "url": "https://x.com/AnushkaSharad",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Twitter/X",
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "people-007",
+    "title": "BlueCow",
+    "url": "https://x.com/BLUECOW009",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Twitter/X",
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "people-008",
+    "title": "Satyam Chauhan",
+    "url": "https://x.com/chauhantwts",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Twitter/X",
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "people-009",
+    "title": "Shiva everything",
+    "url": "https://x.com/Shivams_twt",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Twitter/X",
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "people-010",
+    "title": "Arpit Bhayani",
+    "url": "https://x.com/arpit_bhayani?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Twitter/X",
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "people-011",
+    "title": "Punk@Compiler:~$",
+    "url": "https://x.com/PunkCompiler",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Twitter/X",
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "people-012",
+    "title": "Anant Vichara",
+    "url": "https://x.com/AnantaVichara",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Twitter/X",
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "people-013",
+    "title": "Aditya",
+    "url": "https://x.com/DataDisection",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Twitter/X",
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "people-014",
+    "title": "Priyanshu",
+    "url": "https://x.com/mr_tiger01",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Twitter/X",
+    "topics": [],
+    "difficulty": null,
+    "notes": "This is the one whose work inspired us to make this doc"
+  },
+  {
+    "id": "community-001",
+    "title": "Apac DAO",
+    "url": "https://t.me/Apacdaoweb3projects",
+    "type": "community",
+    "category": "People & Communities to Follow",
+    "subcategory": "Communities & other media",
+    "topics": [],
+    "difficulty": null,
+    "notes": "Telegram"
+  },
+  {
+    "id": "community-002",
+    "title": "Dora DAO",
+    "url": "https://chat.whatsapp.com/Cw9AqPcCR2HAsMXzi2JKg8",
+    "type": "community",
+    "category": "People & Communities to Follow",
+    "subcategory": "Communities & other media",
+    "topics": [],
+    "difficulty": null,
+    "notes": "WhatsApp"
+  },
+  {
+    "id": "community-003",
+    "title": "Polygon",
+    "url": "https://chat.whatsapp.com/EKdU88bx7Hj94hvykapAaK",
+    "type": "community",
+    "category": "People & Communities to Follow",
+    "subcategory": "Communities & other media",
+    "topics": [],
+    "difficulty": null,
+    "notes": "WhatsApp"
+  },
+  {
+    "id": "community-004",
+    "title": "Arbitrum",
+    "url": "https://t.me/arbitrum_india_official",
+    "type": "community",
+    "category": "People & Communities to Follow",
+    "subcategory": "Communities & other media",
+    "topics": [],
+    "difficulty": null,
+    "notes": "Telegram"
+  },
+  {
+    "id": "community-005",
+    "title": "PolluxChain",
+    "url": "https://t.me/polluxdeveloper",
+    "type": "community",
+    "category": "People & Communities to Follow",
+    "subcategory": "Communities & other media",
+    "topics": [],
+    "difficulty": null,
+    "notes": "Telegram"
+  },
+  {
+    "id": "community-006",
+    "title": "Dabl Club",
+    "url": "https://t.me/dablclub",
+    "type": "community",
+    "category": "People & Communities to Follow",
+    "subcategory": "Communities & other media",
+    "topics": [],
+    "difficulty": null,
+    "notes": "Telegram"
+  },
+  {
+    "id": "community-007",
+    "title": "AI & Web3 in India",
+    "url": "https://t.me/web3jedis_india",
+    "type": "community",
+    "category": "People & Communities to Follow",
+    "subcategory": "Communities & other media",
+    "topics": [],
+    "difficulty": null,
+    "notes": "Telegram"
+  },
+  {
+    "id": "community-008",
+    "title": "GirlsWhoCode",
+    "url": "https://girlswhocode.com/",
+    "type": "website",
+    "category": "People & Communities to Follow",
+    "subcategory": "Communities & other media",
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "community-009",
+    "title": "NCSED",
+    "url": "https://www.ncesd.org/",
+    "type": "website",
+    "category": "People & Communities to Follow",
+    "subcategory": "Communities & other media",
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "community-010",
+    "title": "Veritasium",
+    "url": "https://www.youtube.com/@veritasium",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Communities & other media",
+    "topics": [],
+    "difficulty": null,
+    "notes": "Youtube"
+  },
+  {
+    "id": "community-011",
+    "title": "Cleo Abraham",
+    "url": "https://www.youtube.com/@CleoAbram",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Communities & other media",
+    "topics": [],
+    "difficulty": null,
+    "notes": "Youtube"
+  },
+  {
+    "id": "community-012",
+    "title": "Jeffery Chasnov",
+    "url": "https://www.youtube.com/@Jeff-math",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Communities & other media",
+    "topics": [],
+    "difficulty": null,
+    "notes": "Youtube"
+  },
+  {
+    "id": "community-013",
+    "title": "Avey Video School",
+    "url": "https://www.youtube.com/@aevyvideoschool",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Communities & other media",
+    "topics": [],
+    "difficulty": null,
+    "notes": "Youtube"
+  },
+  {
+    "id": "community-014",
+    "title": "Computerphile",
+    "url": "https://www.youtube.com/@Computerphile",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Communities & other media",
+    "topics": [],
+    "difficulty": null,
+    "notes": "Youtube"
+  },
+  {
+    "id": "community-015",
+    "title": "CrashCourse",
+    "url": "https://www.youtube.com/@crashcourse",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Communities & other media",
+    "topics": [],
+    "difficulty": null,
+    "notes": "Youtube"
+  },
+  {
+    "id": "community-016",
+    "title": "ReligionForBreakfast",
+    "url": "https://www.youtube.com/@ReligionForBreakfast",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Communities & other media",
+    "topics": [],
+    "difficulty": null,
+    "notes": "Youtube"
+  },
+  {
+    "id": "community-017",
+    "title": "Harkirat",
+    "url": "https://www.youtube.com/@harkirat1",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Communities & other media",
+    "topics": [],
+    "difficulty": null,
+    "notes": "Youtube"
+  },
+  {
+    "id": "community-018",
+    "title": "3Blue1Brown",
+    "url": "https://www.youtube.com/@3blue1brown",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Communities & other media",
+    "topics": [],
+    "difficulty": null,
+    "notes": "Youtube"
+  },
+  {
+    "id": "community-019",
+    "title": "PhilophiesForLife",
+    "url": "https://www.youtube.com/@PhilosophiesforLife",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Communities & other media",
+    "topics": [],
+    "difficulty": null,
+    "notes": "Youtube"
+  },
+  {
+    "id": "community-020",
+    "title": "Lex Fridman",
+    "url": "https://www.youtube.com/@lexfridman",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Communities & other media",
+    "topics": [],
+    "difficulty": null,
+    "notes": "Youtube"
+  },
+  {
+    "id": "community-021",
+    "title": "Third POV",
+    "url": "https://www.youtube.com/@Third_POV",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Communities & other media",
+    "topics": [],
+    "difficulty": null,
+    "notes": "Yputube"
+  },
+  {
+    "id": "community-022",
+    "title": "Lydia",
+    "url": "https://www.youtube.com/@lydia-",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Communities & other media",
+    "topics": [],
+    "difficulty": null,
+    "notes": "Youtube"
+  },
+  {
+    "id": "community-023",
+    "title": "Spanning Tree",
+    "url": "https://www.youtube.com/@SpanningTree",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Communities & other media",
+    "topics": [],
+    "difficulty": null,
+    "notes": "Youtube"
+  },
+  {
+    "id": "community-024",
+    "title": "Polylog",
+    "url": "https://www.youtube.com/@PolylogCS",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Communities & other media",
+    "topics": [],
+    "difficulty": null,
+    "notes": "Youtube"
+  },
+  {
+    "id": "community-025",
+    "title": "Arpit Bhayani",
+    "url": "https://www.youtube.com/@AsliEngineering",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Communities & other media",
+    "topics": [],
+    "difficulty": null,
+    "notes": "Youtube"
+  },
+  {
+    "id": "community-026",
+    "title": "Marcello Design X",
+    "url": "https://www.youtube.com/@marcelodesignx2324",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Communities & other media",
+    "topics": [],
+    "difficulty": null,
+    "notes": "Youtube"
+  },
+  {
+    "id": "threads-001",
+    "title": "Major Tom good posts",
+    "url": "https://x.com/AnimeshK923/status/1945903055838330898",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Threads",
+    "topics": [],
+    "difficulty": null,
+    "notes": "Twitter"
+  },
+  {
+    "id": "threads-002",
+    "title": "Career Mistakes people make",
+    "url": "https://x.com/neembu_paani31/status/1942546452128858148",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Threads",
+    "topics": [],
+    "difficulty": null,
+    "notes": "Tomato"
+  },
+  {
+    "id": "threads-003",
+    "title": "Books on SWE",
+    "url": "https://x.com/systemdesignone/status/1937118521693003929",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Threads",
+    "topics": [],
+    "difficulty": null,
+    "notes": "Neo Kim"
+  },
+  {
+    "id": "threads-004",
+    "title": "Shivam Bhadani’s twts",
+    "url": "https://x.com/Resorcinolworks/status/1936160329983054166",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Threads",
+    "topics": [],
+    "difficulty": null,
+    "notes": "Reso"
+  },
+  {
+    "id": "threads-005",
+    "title": "Projects to grow",
+    "url": "https://x.com/AbhinavXJ/status/1935384262058115146",
+    "type": "social",
+    "category": "People & Communities to Follow",
+    "subcategory": "Threads",
+    "topics": [],
+    "difficulty": null,
+    "notes": "Abhinav"
+  },
+  {
+    "id": "softskills-001",
+    "title": "How to win friends & influence people",
+    "url": "https://socialskillswisdom.com/",
+    "type": "website",
+    "category": "SoftSkills & Personality Development",
+    "subcategory": null,
+    "topics": [
+      "Soft Skills"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "softskills-002",
+    "title": "Ted",
+    "url": "https://www.youtube.com/@TED",
+    "type": "social",
+    "category": "SoftSkills & Personality Development",
+    "subcategory": null,
+    "topics": [
+      "Soft Skills"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "softskills-003",
+    "title": "Vihn Giang",
+    "url": "https://www.youtube.com/@askvinh",
+    "type": "social",
+    "category": "SoftSkills & Personality Development",
+    "subcategory": null,
+    "topics": [
+      "Soft Skills"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "softskills-004",
+    "title": "Toastmasters",
+    "url": "https://www.youtube.com/@toastmasters",
+    "type": "social",
+    "category": "SoftSkills & Personality Development",
+    "subcategory": null,
+    "topics": [
+      "Soft Skills"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "softskills-005",
+    "title": "Karl Niilo",
+    "url": "https://www.youtube.com/@karlniilo2420",
+    "type": "social",
+    "category": "SoftSkills & Personality Development",
+    "subcategory": null,
+    "topics": [
+      "Soft Skills"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "softskills-006",
+    "title": "Improvement Pill",
+    "url": "https://www.youtube.com/@ImprovementPill",
+    "type": "social",
+    "category": "SoftSkills & Personality Development",
+    "subcategory": null,
+    "topics": [
+      "Soft Skills"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "softskills-007",
+    "title": "Serious Varun",
+    "url": "https://www.youtube.com/@seriousvarun7583",
+    "type": "social",
+    "category": "SoftSkills & Personality Development",
+    "subcategory": null,
+    "topics": [
+      "Soft Skills"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "softskills-008",
+    "title": "Unsolicited Advice",
+    "url": "https://www.youtube.com/@unsolicitedadvice9198",
+    "type": "social",
+    "category": "SoftSkills & Personality Development",
+    "subcategory": null,
+    "topics": [
+      "Soft Skills"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "softskills-009",
+    "title": "The art of seduction",
+    "url": "https://ia903203.us.archive.org/20/items/the-art-of-seduction-robert-greene/the-art-of-seduction-robert-greene.pdf",
+    "type": "book",
+    "category": "SoftSkills & Personality Development",
+    "subcategory": null,
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "softskills-010",
+    "title": "Can’t Hurt Me",
+    "url": "https://www.researchgate.net/publication/393748711_Can't_Hurt_Me-Book",
+    "type": "book",
+    "category": "SoftSkills & Personality Development",
+    "subcategory": null,
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "softskills-011",
+    "title": "Maha Upnishads",
+    "url": "https://spiritual-minds.com/easternrelgions/upanishads/108upanishads/MahaUpanishad.pdf",
+    "type": "book",
+    "category": "SoftSkills & Personality Development",
+    "subcategory": null,
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "softskills-012",
+    "title": "Quran",
+    "url": "https://alrashidmosque.ca/wp-content/uploads/2019/05/The-Quran-Saheeh-International.pdf",
+    "type": "book",
+    "category": "SoftSkills & Personality Development",
+    "subcategory": null,
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "softskills-013",
+    "title": "Bible",
+    "url": "https://csbible.com/wp-content/uploads/2018/03/CSB_Pew_Bible_2nd_Printing.pdf",
+    "type": "book",
+    "category": "SoftSkills & Personality Development",
+    "subcategory": null,
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "softskills-014",
+    "title": "Ece Homo",
+    "url": "https://www.holybooks.com/wp-content/uploads/The-complete-works-of-Friedrich-Nietzsche-VOL-XVII.pdf",
+    "type": "book",
+    "category": "SoftSkills & Personality Development",
+    "subcategory": null,
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "softskills-015",
+    "title": "The Alchemist",
+    "url": "https://ia600907.us.archive.org/2/items/OceanofPDF.comTheAlchemist/_OceanofPDF.com_The_Alchemist.pdf",
+    "type": "book",
+    "category": "SoftSkills & Personality Development",
+    "subcategory": null,
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "softskills-016",
+    "title": "The monk who sold his Ferrari",
+    "url": "https://ati.dae.gov.in/ati12052021_5.pdf",
+    "type": "book",
+    "category": "SoftSkills & Personality Development",
+    "subcategory": null,
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "softskills-017",
+    "title": "The Song of Achilles",
+    "url": "https://ia802300.us.archive.org/5/items/sq_20211001/the-song-books.yossr.com",
+    "type": "book",
+    "category": "SoftSkills & Personality Development",
+    "subcategory": null,
+    "topics": [],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "aptitude-001",
+    "title": "Indiabix for practice",
+    "url": "https://www.indiabix.com/",
+    "type": "website",
+    "category": "Aptitude",
+    "subcategory": null,
+    "topics": [
+      "Aptitude"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "extra-001",
+    "title": "MCQ Practise for other topics",
+    "url": "https://www.interviewbit.com/technical-interview-questions/#mcqs",
+    "type": "practice",
+    "category": "Extra Resources",
+    "subcategory": null,
+    "topics": [
+      "MCQ"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "extra-002",
+    "title": "Structure and Interpretation of Computer Programs",
+    "url": "https://web.mit.edu/6.001/6.037/sicp.pdf",
+    "type": "book",
+    "category": "Extra Resources",
+    "subcategory": null,
+    "topics": [
+      "Computer Science"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "extra-003",
+    "title": "Roadmapsh",
+    "url": "https://roadmap.sh/",
+    "type": "website",
+    "category": "Extra Resources",
+    "subcategory": null,
+    "topics": [
+      "Computer Science"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "extra-004",
+    "title": "ScienceFair",
+    "url": "https://www.sciencefair.io/",
+    "type": "website",
+    "category": "Extra Resources",
+    "subcategory": null,
+    "topics": [
+      "Computer Science"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "extra-005",
+    "title": "Computer Science",
+    "url": "https://www.computerscience.org/",
+    "type": "website",
+    "category": "Extra Resources",
+    "subcategory": null,
+    "topics": [
+      "Computer Science"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "extra-006",
+    "title": "Rochester Institute of Technology",
+    "url": "https://www.rit.edu/computing/direct-links-cs-resources",
+    "type": "website",
+    "category": "Extra Resources",
+    "subcategory": null,
+    "topics": [
+      "Computer Science"
+    ],
+    "difficulty": null,
+    "notes": null
+  },
+  {
+    "id": "opensox-001",
+    "title": "OpenSox.ai",
+    "url": "https://www.opensox.ai/",
+    "type": "website",
+    "category": "Open Source",
+    "subcategory": null,
+    "topics": [
+      "Open Source",
+      "Projects"
+    ],
+    "difficulty": null,
+    "notes": null
+  }
+]
