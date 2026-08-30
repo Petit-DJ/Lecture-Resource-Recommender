@@ -30,3 +30,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+.prettierignore
+.prettierrc
+bun.lock
+bunfig.toml
+
+.prettierignore
+.prettierrc

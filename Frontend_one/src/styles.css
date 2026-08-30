@@ -37,7 +37,6 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
-  --color-ring-offset-background: var(--background);
   --color-sidebar: var(--sidebar);
   --color-sidebar-foreground: var(--sidebar-foreground);
   --color-sidebar-primary: var(--sidebar-primary);
@@ -50,71 +49,71 @@
 
 :root {
   --radius: 1rem;
-  --background: oklch(0.985 0.006 250);
-  --foreground: oklch(0.19 0.03 265);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.19 0.03 265);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.19 0.03 265);
-  --primary: oklch(0.55 0.23 265);
-  --primary-foreground: oklch(0.99 0.005 250);
-  --secondary: oklch(0.955 0.012 260);
-  --secondary-foreground: oklch(0.25 0.04 265);
-  --muted: oklch(0.958 0.008 255);
-  --muted-foreground: oklch(0.53 0.03 262);
-  --accent: oklch(0.94 0.05 265);
-  --accent-foreground: oklch(0.3 0.12 265);
-  --violet: oklch(0.58 0.23 300);
-  --cyan: oklch(0.75 0.14 205);
-  --lime: oklch(0.85 0.19 125);
-  --coral: oklch(0.7 0.18 25);
-  --destructive: oklch(0.6 0.22 25);
-  --destructive-foreground: oklch(0.99 0.005 250);
-  --border: oklch(0.92 0.01 260);
-  --input: oklch(0.92 0.01 260);
-  --ring: oklch(0.55 0.23 265);
-  --sidebar: oklch(0.985 0.006 250);
-  --sidebar-foreground: oklch(0.19 0.03 265);
-  --sidebar-primary: oklch(0.55 0.23 265);
-  --sidebar-primary-foreground: oklch(0.99 0.005 250);
-  --sidebar-accent: oklch(0.94 0.05 265);
-  --sidebar-accent-foreground: oklch(0.3 0.12 265);
-  --sidebar-border: oklch(0.92 0.01 260);
-  --sidebar-ring: oklch(0.55 0.23 265);
+  /* Neo-brutalist theme */
+  --background: #fbf9f4; /* Off-white / cream */
+  --foreground: #171124; /* Very dark purple/black */
+  --card: #ffffff;
+  --card-foreground: #171124;
+  --popover: #ffffff;
+  --popover-foreground: #171124;
+  
+  --primary: #fb5f5a; /* Red/Coral */
+  --primary-foreground: #ffffff;
+  
+  --secondary: #e9e3fa; /* Light purple */
+  --secondary-foreground: #171124;
+  
+  --muted: #f4f0ec;
+  --muted-foreground: #6c667a;
+  
+  --accent: #d8f1f8;
+  --accent-foreground: #171124;
+  
+  --violet: #8465fc;
+  --cyan: #0bdce7;
+  --lime: #e5f011;
+  --coral: #fb5f5a;
+  
+  --destructive: #ff3333;
+  --destructive-foreground: #ffffff;
+  
+  --border: #171124;
+  --input: #171124;
+  --ring: #171124;
+  
+  --sidebar: #fbf9f4;
+  --sidebar-foreground: #171124;
+  --sidebar-primary: #fb5f5a;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #d8f1f8;
+  --sidebar-accent-foreground: #171124;
+  --sidebar-border: #171124;
+  --sidebar-ring: #171124;
 
-  --gradient-hero: linear-gradient(
-    135deg,
-    oklch(0.55 0.23 265) 0%,
-    oklch(0.58 0.23 300) 50%,
-    oklch(0.72 0.15 205) 100%
-  );
-  --gradient-surface: radial-gradient(
-      1000px 500px at 12% -10%,
-      oklch(0.9 0.09 280 / 0.55),
-      transparent 60%
-    ),
-    radial-gradient(900px 480px at 92% 0%, oklch(0.9 0.09 200 / 0.5), transparent 62%);
-  --shadow-soft: 0 1px 2px oklch(0.19 0.03 265 / 0.05), 0 12px 32px oklch(0.19 0.03 265 / 0.07);
-  --shadow-lift: 0 2px 6px oklch(0.19 0.03 265 / 0.06), 0 22px 48px oklch(0.35 0.15 275 / 0.16);
+  --shadow-brutal: 4px 4px 0px 0px var(--foreground);
+  --shadow-brutal-sm: 2px 2px 0px 0px var(--foreground);
+  --shadow-brutal-hover: 6px 6px 0px 0px var(--foreground);
 }
 
 .dark {
-  --background: oklch(0.17 0.03 265);
-  --foreground: oklch(0.97 0.006 250);
-  --card: oklch(0.22 0.035 265);
-  --card-foreground: oklch(0.97 0.006 250);
-  --popover: oklch(0.22 0.035 265);
-  --popover-foreground: oklch(0.97 0.006 250);
-  --primary: oklch(0.7 0.19 270);
-  --primary-foreground: oklch(0.17 0.03 265);
-  --secondary: oklch(0.27 0.04 265);
-  --secondary-foreground: oklch(0.97 0.006 250);
-  --muted: oklch(0.27 0.04 265);
-  --muted-foreground: oklch(0.72 0.03 262);
-  --accent: oklch(0.32 0.07 275);
-  --accent-foreground: oklch(0.95 0.02 265);
-  --border: oklch(1 0 0 / 12%);
-  --input: oklch(1 0 0 / 15%);
+  /* Minimal dark mode if needed, keep brutalist style */
+  --background: #171124;
+  --foreground: #fbf9f4;
+  --card: #201a2d;
+  --card-foreground: #fbf9f4;
+  --popover: #201a2d;
+  --popover-foreground: #fbf9f4;
+  --primary: #fb5f5a;
+  --primary-foreground: #171124;
+  --secondary: #3b3252;
+  --secondary-foreground: #fbf9f4;
+  --muted: #3b3252;
+  --muted-foreground: #a09bab;
+  --accent: #4a4163;
+  --accent-foreground: #fbf9f4;
+  --border: #fbf9f4;
+  --input: #fbf9f4;
+  --ring: #fbf9f4;
 }
 
 @layer base {
@@ -124,8 +123,6 @@
 
   body {
     background-color: var(--color-background);
-    background-image: var(--gradient-surface);
-    background-repeat: no-repeat;
     color: var(--color-foreground);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
@@ -139,33 +136,62 @@
   }
 }
 
-@utility text-gradient {
-  background-image: var(--gradient-hero);
-  background-clip: text;
-  color: transparent;
+@utility shadow-brutal {
+  box-shadow: var(--shadow-brutal);
 }
-
-@utility bg-hero-gradient {
-  background-image: var(--gradient-hero);
+@utility shadow-brutal-sm {
+  box-shadow: var(--shadow-brutal-sm);
 }
-
-@utility shadow-soft {
-  box-shadow: var(--shadow-soft);
-}
-
-@utility shadow-lift {
-  box-shadow: var(--shadow-lift);
+@utility shadow-brutal-hover {
+  box-shadow: var(--shadow-brutal-hover);
 }
 
 @utility card-surface {
   background-color: var(--color-card);
-  border: 1px solid var(--color-border);
+  border: 2px solid var(--color-border);
   border-radius: var(--radius-3xl);
-  box-shadow: var(--shadow-soft);
-  transition:
-    transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
-    box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1),
-    border-color 220ms ease;
+  box-shadow: var(--shadow-brutal);
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+@utility card-surface-dark {
+  background-color: #1a1130;
+  color: white;
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-3xl);
+  box-shadow: 6px 6px 0px 0px #4d3392;
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+@utility input-brutal {
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  transition: all 150ms ease;
+
+  &:focus-visible {
+    outline: none;
+    box-shadow: var(--shadow-brutal-sm);
+    transform: translate(-2px, -2px);
+  }
+}
+
+@utility btn-brutal {
+  border: 2px solid var(--color-border);
+  border-radius: 9999px;
+  font-weight: 600;
+  transition: all 150ms ease;
+
+  &:hover {
+    box-shadow: var(--shadow-brutal-sm);
+    transform: translate(-2px, -2px);
+  }
+
+  &:active {
+    box-shadow: none;
+    transform: translate(0, 0);
+  }
 }
 
 @keyframes rise-in {

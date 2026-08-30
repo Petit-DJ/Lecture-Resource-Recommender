@@ -27,43 +27,35 @@ export const ANALYSIS_STAGES = ["Reading your notes", "Identifying topics", "Fin
 
 export function AnalysisProgress({ stage }: { stage: number }) {
   return (
-    <div className="card-surface animate-rise mx-auto max-w-xl space-y-5 p-8">
-      <h2 className="text-xl font-semibold">
-        {stage < 2 ? "Understanding your lecture..." : "Finding resources..."}
-      </h2>
-      <ol className="space-y-3">
-        {ANALYSIS_STAGES.map((label, i) => {
-          const done = i < stage;
-          const active = i === stage;
-          return (
-            <li
-              key={label}
-              className={cn(
-                "flex items-center gap-3 rounded-2xl border px-4 py-3 transition-all duration-500",
-                done && "border-lime/50 bg-lime/10",
-                active && "border-primary/40 bg-primary/5",
-                !done && !active && "border-border opacity-55",
-              )}
-            >
-              <span
+    <div className="flex flex-col sm:flex-row items-center gap-4 text-sm font-bold animate-rise py-4">
+      <div className="hidden">
+        <span className="text-xl font-semibold">
+          {stage < 2 ? "Understanding your lecture..." : "Finding resources..."}
+        </span>
+      </div>
+      {ANALYSIS_STAGES.map((label, i) => {
+        const done = i <= stage;
+        const active = i === stage;
+        return (
+          <div key={label} className="flex items-center gap-4">
+             <div
                 className={cn(
-                  "flex size-7 items-center justify-center rounded-full",
-                  done ? "bg-lime/40 text-foreground" : "bg-primary/10 text-primary",
+                  "flex items-center gap-2 border-2 rounded-full px-4 py-2 shadow-brutal-sm transition-all duration-500",
+                  done ? "border-border bg-background text-foreground" : "border-muted-foreground bg-muted text-muted-foreground",
+                  active && "border-border bg-lime"
                 )}
-              >
-                {done ? (
-                  <Check className="size-4" />
-                ) : active ? (
-                  <Loader2 className="size-4 animate-spin" />
-                ) : (
-                  <span className="text-xs font-semibold">{i + 1}</span>
-                )}
-              </span>
-              <span className="text-sm font-medium">{label}</span>
-            </li>
-          );
-        })}
-      </ol>
+             >
+                {active && <Loader2 className="size-4 animate-spin" />}
+                {label}
+             </div>
+             {i < ANALYSIS_STAGES.length - 1 && (
+               <div className="hidden sm:block text-violet">
+                 &rarr;
+               </div>
+             )}
+          </div>
+        );
+      })}
     </div>
   );
 }

@@ -1,9 +1,10 @@
-import { ChevronDown, UserRound } from "lucide-react";
+import { ChevronDown, SlidersHorizontal, UserRound } from "lucide-react";
 import { useState } from "react";
 import type { AcademicLevel, LearnerProfile, SkillLevel } from "@/lib/api";
 import { cn } from "@/lib/utils";
 
-const LEVELS: { value: AcademicLevel; label: string }[] = [
+const LEVELS: { value: AcademicLevel | ""; label: string }[] = [
+  { value: "", label: "Skip for now" },
   { value: "school", label: "School" },
   { value: "first_year", label: "First Year" },
   { value: "second_year", label: "Second Year" },
@@ -42,10 +43,10 @@ function Chip({
       type="button"
       onClick={onClick}
       className={cn(
-        "rounded-full border px-3.5 py-1.5 text-sm transition-all duration-200 hover:-translate-y-0.5",
+        "rounded-full border-2 border-border px-4 py-2 text-sm font-bold transition-all duration-200",
         active
-          ? "border-primary bg-primary/10 font-medium text-primary"
-          : "border-border bg-card text-muted-foreground hover:border-primary/40 hover:text-foreground",
+          ? "bg-violet text-background shadow-none translate-y-0.5"
+          : "bg-background text-foreground shadow-brutal-sm hover:-translate-y-0.5",
       )}
     >
       {children}
@@ -60,12 +61,6 @@ export function LearnerProfilePanel({
   profile: LearnerProfile;
   onChange: (p: LearnerProfile) => void;
 }) {
-  const [open, setOpen] = useState(false);
-  const count =
-    (profile.academic_level ? 1 : 0) +
-    (profile.skill_level ? 1 : 0) +
-    (profile.interests?.length ?? 0);
-
   const toggleInterest = (interest: string) => {
     const current = profile.interests ?? [];
     onChange({
@@ -77,97 +72,80 @@ export function LearnerProfilePanel({
   };
 
   return (
-    <section className="card-surface overflow-hidden">
-      <button
-        type="button"
-        onClick={() => setOpen((o) => !o)}
-        className="flex w-full items-center justify-between gap-3 px-5 py-4 text-left transition-colors hover:bg-secondary/50"
-      >
-        <span className="flex items-center gap-2.5">
-          <span className="flex size-8 items-center justify-center rounded-xl bg-accent text-accent-foreground">
-            <UserRound className="size-4" />
-          </span>
-          <span>
-            <span className="block text-sm font-semibold">Learner profile</span>
-            <span className="block text-xs text-muted-foreground">
-              Optional — helps tune recommendations
-            </span>
-          </span>
-        </span>
-        <span className="flex items-center gap-2 text-xs text-muted-foreground">
-          {count > 0 && (
-            <span className="rounded-full bg-primary/10 px-2 py-0.5 font-medium text-primary">
-              {count} set
-            </span>
-          )}
-          <ChevronDown className={cn("size-4 transition-transform", open && "rotate-180")} />
-        </span>
-      </button>
+    <section className="card-surface p-6">
+      <div className="flex items-center justify-between">
+        <div>
+          <h2 className="text-xl font-bold">Your context</h2>
+          <p className="text-xs text-muted-foreground mt-1">Optional — helps tailor your picks.</p>
+        </div>
+        <SlidersHorizontal className="size-5 text-violet" />
+      </div>
 
-      {open && (
-        <div className="space-y-5 border-t border-border px-5 py-5">
-          <div>
-            <p className="mb-2.5 text-xs font-semibold tracking-[0.14em] text-muted-foreground uppercase">
-              Academic level
-            </p>
-            <div className="flex flex-wrap gap-2">
+      <div className="mt-6 space-y-6">
+        <div>
+          <label className="mb-3 block text-xs font-bold tracking-[0.14em] text-foreground uppercase">
+            Academic level
+          </label>
+          <div className="relative">
+            <select
+              className="w-full appearance-none rounded-2xl border-2 border-border bg-background px-4 py-3 text-sm font-bold text-foreground focus:outline-none focus:ring-2 focus:ring-violet"
+              value={profile.academic_level || ""}
+              onChange={(e) =>
+                onChange({
+                  ...profile,
+                  academic_level: (e.target.value as AcademicLevel) || null,
+                })
+              }
+            >
               {LEVELS.map((l) => (
-                <Chip
-                  key={l.value}
-                  active={profile.academic_level === l.value}
-                  onClick={() =>
-                    onChange({
-                      ...profile,
-                      academic_level: profile.academic_level === l.value ? null : l.value,
-                    })
-                  }
-                >
+                <option key={l.value} value={l.value}>
                   {l.label}
-                </Chip>
+                </option>
               ))}
-            </div>
-          </div>
-
-          <div>
-            <p className="mb-2.5 text-xs font-semibold tracking-[0.14em] text-muted-foreground uppercase">
-              Skill level
-            </p>
-            <div className="flex flex-wrap gap-2">
-              {SKILLS.map((s) => (
-                <Chip
-                  key={s.value}
-                  active={profile.skill_level === s.value}
-                  onClick={() =>
-                    onChange({
-                      ...profile,
-                      skill_level: profile.skill_level === s.value ? null : s.value,
-                    })
-                  }
-                >
-                  {s.label}
-                </Chip>
-              ))}
-            </div>
-          </div>
-
-          <div>
-            <p className="mb-2.5 text-xs font-semibold tracking-[0.14em] text-muted-foreground uppercase">
-              Interests
-            </p>
-            <div className="flex flex-wrap gap-2">
-              {INTERESTS.map((i) => (
-                <Chip
-                  key={i}
-                  active={(profile.interests ?? []).includes(i)}
-                  onClick={() => toggleInterest(i)}
-                >
-                  {i}
-                </Chip>
-              ))}
-            </div>
+            </select>
+            <ChevronDown className="pointer-events-none absolute right-4 top-1/2 size-4 -translate-y-1/2 text-foreground" />
           </div>
         </div>
-      )}
+
+        <div>
+          <label className="mb-3 block text-xs font-bold tracking-[0.14em] text-foreground uppercase">
+            Skill level
+          </label>
+          <div className="flex flex-wrap gap-2">
+            {SKILLS.map((s) => (
+              <Chip
+                key={s.value}
+                active={profile.skill_level === s.value}
+                onClick={() =>
+                  onChange({
+                    ...profile,
+                    skill_level: profile.skill_level === s.value ? null : s.value,
+                  })
+                }
+              >
+                {s.label}
+              </Chip>
+            ))}
+          </div>
+        </div>
+
+        <div>
+          <label className="mb-3 block text-xs font-bold tracking-[0.14em] text-foreground uppercase">
+            Interests
+          </label>
+          <div className="flex flex-wrap gap-2">
+            {INTERESTS.map((i) => (
+              <Chip
+                key={i}
+                active={(profile.interests ?? []).includes(i)}
+                onClick={() => toggleInterest(i)}
+              >
+                {i}
+              </Chip>
+            ))}
+          </div>
+        </div>
+      </div>
     </section>
   );
 }
